@@ -19,4 +19,17 @@
       form.reset();
     });
   });
+  const roll = document.querySelector("[data-roll-game]");
+  if (roll){
+    roll.addEventListener("click", () => {
+      const cards = Array.from(document.querySelectorAll("article.game-card[id]"));
+      if (!cards.length) return;
+      const pick = cards[Math.floor(Math.random() * cards.length)];
+      const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      pick.scrollIntoView({behavior: reduce ? "auto" : "smooth", block: "center"});
+      cards.forEach((c) => c.classList.remove("is-rolled"));
+      pick.classList.add("is-rolled");
+      window.setTimeout(() => pick.classList.remove("is-rolled"), 1800);
+    });
+  }
 })();

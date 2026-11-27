@@ -5,3 +5,5 @@ An example static website for Royal Authority Games, using the official logo, th
 GitHub Pages is served from the `main` branch root. Pages include a `noindex,nofollow` meta tag.
 
 Contact: info@royalauthoritygames.com
+
+The homepage hero is a tatami play-session illustration (webp, with a JPEG fallback). Additional mascot poses appear on Games (dice and TCG) and Partners (playtest table-flip), plus a playful 404 page.

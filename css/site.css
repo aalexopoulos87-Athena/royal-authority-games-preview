@@ -215,7 +215,8 @@ textarea{min-height:140px;resize:vertical}
 .page-hero-inner{max-width:var(--max);margin:0 auto;position:relative}
 .page-hero h1{font-size:clamp(2.8rem,6vw,5rem)}
 .about-hero{padding-bottom:72px}
-.games-page .game-grid{grid-template-columns:repeat(2,1fr)}
+.games-page .game-grid{grid-template-columns:repeat(3,1fr)}
+.games-page .game-art{height:200px}
 .games-page .games-wrap{grid-template-columns:1fr}
 .games-page .game-art{height:260px}
 .faq{display:grid;gap:0;border-top:1px solid var(--line);margin-top:24px}
@@ -271,3 +272,82 @@ textarea{min-height:140px;resize:vertical}
 .partner-band .contact-card p[style]{color:var(--cream) !important}
 .partner-band .eyebrow{color:var(--gold)}
 .section-inner.about-lead{position:relative;padding-bottom:40px;min-height:280px}
+
+
+/* Tatami play-session hero */
+.hero-tatami{position:relative;height:clamp(520px, calc(100vw * 9 / 16), 800px);min-height:0;display:grid;align-items:center;overflow:hidden;background:#FEEED5;color:var(--navy)}
+.hero-tatami .hero-art{position:absolute;inset:0}
+.hero-tatami .hero-art picture,.hero-tatami .hero-art img{position:absolute;inset:0;width:100%;height:100%;display:block;object-fit:cover;object-position:right center}
+.hero-shade{position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(90deg, rgba(246,240,228,.78) 0%, rgba(246,240,228,.62) 20%, rgba(246,240,228,.28) 34%, rgba(246,240,228,0) 48%)}
+.hero-tatami .hero-inner{position:relative;z-index:2;max-width:var(--max);margin:0 auto;padding:56px 24px 64px;width:100%}
+.hero-tatami h1{font-size:clamp(2.55rem, 4.4vw, 4.15rem);margin-bottom:12px}
+.hero-tatami .hero-copy{max-width:21.5rem}
+.hero-tatami .lede{color:var(--muted);max-width:21.5rem;font-size:1.02rem;margin-bottom:22px}
+
+.hero-kickers{background:var(--washi);padding:22px 24px 6px;position:relative;z-index:1}
+.hero-kickers-inner{max-width:var(--max);margin:0 auto;display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.hero-kickers-inner strong{display:block;color:var(--navy);font-size:1.05rem;letter-spacing:.02em;text-transform:none;font-family:var(--serif);font-weight:600;margin-bottom:2px}
+.hero-kickers-inner div{color:var(--muted);font-size:.76rem;letter-spacing:.08em;text-transform:uppercase}
+
+/* Games dice teaser + TCG block */
+.dice-teaser{display:grid;grid-template-columns:minmax(0,1fr) 220px;gap:24px;align-items:center;margin:0 0 48px;padding:8px 0 8px}
+.dice-copy h2{font-size:clamp(1.8rem,3vw,2.5rem);margin:0 0 8px}
+.dice-copy p{color:var(--muted);max-width:34rem}
+.mascot-dice{margin:0;display:flex;flex-direction:column;align-items:center;position:relative}
+.mascot-dice .mascot-art,.mascot-dice picture{width:min(210px,100%);height:auto}
+.mascot-dice picture{display:block}
+.mascot-dice img{width:100%;height:auto;display:block;filter:drop-shadow(0 12px 18px rgba(16,21,61,.12));animation:mascot-float 4.2s ease-in-out infinite;transform-origin:50% 100%}
+.mascot-dice .speech{left:auto;right:-8px;top:8%;border-radius:18px 18px 18px 4px}
+
+.tcg-block{position:relative;margin:24px 0 36px;padding-top:12px}
+.tcg-head{display:grid;grid-template-columns:minmax(0,1fr) 280px;gap:16px;align-items:end;margin-bottom:24px}
+.mascot-tcg{margin:0;position:relative;justify-self:end;max-width:280px}
+.mascot-tcg .mascot-art,.mascot-tcg picture,.mascot-tcg img{width:min(260px,100%);height:auto;display:block}
+.mascot-tcg img{filter:drop-shadow(0 12px 18px rgba(16,21,61,.12));animation:mascot-float 4.6s ease-in-out infinite}
+.mascot-tcg .speech{left:8%;top:-6px;border-radius:18px 18px 18px 4px}
+.tabletop-head{margin:56px 0 24px}
+
+/* Playtest / table-flip strip */
+.playtest-strip{display:grid;grid-template-columns:240px minmax(0,1fr);gap:20px;align-items:center;margin:56px 0 16px;padding:32px 32px 24px;overflow:visible;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);position:relative}
+.playtest-strip h2{font-size:clamp(1.7rem,3vw,2.4rem);margin:0 0 8px}
+.playtest-strip p{color:var(--muted);margin:0;max-width:38rem}
+.mascot-flip{margin:0;position:relative;justify-self:center}
+.mascot-flip picture,.mascot-flip img,.mascot-flip .mascot-art{width:min(210px,100%);height:auto;display:block}
+.mascot-flip img{filter:drop-shadow(0 12px 18px rgba(16,21,61,.12));animation:mascot-float 3.8s ease-in-out infinite}
+.mascot-flip .speech{left:50%;top:-4px;transform:translate(-20%,0);border-radius:18px 18px 4px 18px;white-space:normal;max-width:11rem;text-align:center}
+
+.game-card.is-rolled{outline:3px solid var(--gold);outline-offset:4px;transform:translateY(-6px) scale(1.015);box-shadow:var(--shadow)}
+
+/* 404 */
+.page-404{min-height:calc(100vh - var(--header) - 220px);display:grid;align-items:center;padding:48px 24px 80px}
+.page-404-inner{max-width:var(--max);margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:32px;align-items:center}
+.page-404 h1{font-size:clamp(2.4rem,5vw,4rem)}
+
+@media (max-width: 980px){
+  .dice-teaser,.tcg-head,.playtest-strip,.page-404-inner{grid-template-columns:1fr}
+  .mascot-tcg,.mascot-dice,.mascot-flip{display:none} /* default hide extras; re-enable one per page below */
+  body.games-page .mascot-dice{display:flex;max-width:160px;margin:0 auto}
+  body.games-page .mascot-dice picture,body.games-page .mascot-dice img{width:150px}
+  body.partners-page .mascot-flip,body.page-404 .mascot-flip{display:block;max-width:180px;margin:0 auto}
+  body.partners-page .mascot-flip img,body.page-404 .mascot-flip img{width:180px}
+  .playtest-strip{padding:22px 20px;text-align:center}
+  .playtest-strip p{margin:0 auto}
+  .dice-teaser{text-align:center;margin-bottom:32px}
+  .dice-copy p{margin-left:auto;margin-right:auto}
+  .tcg-head{margin-bottom:16px}
+}
+@media (max-width: 800px){
+  .hero-tatami{display:flex;flex-direction:column;height:auto;min-height:0;background:linear-gradient(180deg,#FFF8EE,var(--washi));align-items:stretch}
+  .hero-tatami .hero-art{position:relative;order:2;height:min(68vw,380px);min-height:260px}
+  .hero-kickers-inner{grid-template-columns:1fr;gap:16px;text-align:left}
+  .hero-tatami h1{font-size:clamp(2.4rem,11vw,3.4rem)}
+  .hero-tatami .hero-art picture,.hero-tatami .hero-art img{object-position:78% 58%}
+  .hero-shade{background:linear-gradient(180deg, var(--washi) 0%, rgba(246,240,228,0) 28%);height:48px;top:auto;bottom:auto;order:2}
+  .hero-tatami .hero-inner{order:1;padding:36px 20px 12px}
+  .hero-tatami .hero-copy{max-width:none}
+  .hero-tatami .kicker{margin-top:20px}
+}
+@media (prefers-reduced-motion: reduce){
+  .mascot-dice img,.mascot-tcg img,.mascot-flip img{animation:none}
+  .game-card.is-rolled{transform:none}
+}
