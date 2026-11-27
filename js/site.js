@@ -91,7 +91,7 @@
         playPose(el);
         armed = true;
         startInterval();
-      }, { threshold: 0.4 });
+      }, { threshold: 0.25, rootMargin: "0px 0px 0px 0px" });
       io.observe(el);
     });
   }
