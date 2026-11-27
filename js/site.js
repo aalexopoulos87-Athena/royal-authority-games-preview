@@ -41,7 +41,7 @@
     el.classList.add("is-animating");
   }
   if (!poseReduce.matches){
-    document.querySelectorAll(".mascot-dice, .mascot-tcg, .mascot-flip").forEach((el) => {
+    document.querySelectorAll(".mascot-dice, .mascot-tcg, .mascot-flip, .mascot-chase").forEach((el) => {
       let intervalId = null;
       let resumeId = null;
       let nextAt = 0;
