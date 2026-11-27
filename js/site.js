@@ -1,0 +1,22 @@
+(function(){
+  const toggle = document.querySelector(".menu-toggle");
+  const nav = document.querySelector(".nav");
+  if (toggle && nav){
+    toggle.addEventListener("click", () => {
+      const open = nav.classList.toggle("open");
+      toggle.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+  }
+  document.querySelectorAll("form[data-preview]").forEach((form) => {
+    form.addEventListener("submit", (e) => {
+      e.preventDefault();
+      const status = form.querySelector(".form-status");
+      if (status){
+        status.hidden = false;
+        status.dataset.ok = "1";
+        status.textContent = "Thanks — this example site does not send messages yet. Email info@royalauthoritygames.com and we will get back to you.";
+      }
+      form.reset();
+    });
+  });
+})();
