@@ -36,13 +36,17 @@
 <main id="main">
 <section class="hero">
     <div class="hero-bg"></div>
+    <span class="sparkle sparkle-a" aria-hidden="true"></span>
+    <span class="sparkle sparkle-b" aria-hidden="true"></span>
+    <span class="sparkle sparkle-c" aria-hidden="true"></span>
     <div class="hero-inner">
-      <div>
+      <div class="hero-copy">
+        <p class="jp-label">ようこそ</p>
         <p class="eyebrow">IP licensing · Game development</p>
         <h1>Worlds worth <em>playing.</em></h1>
         <p class="lede">Royal Authority Games partners with rights holders to design, prototype, and produce trading card and tabletop games that honor the source and feel inevitable on the table.</p>
         <div class="cta-row">
-          <a class="btn btn-gold" href="games.html">View the slate</a>
+          <a class="btn" href="games.html">View the slate</a>
           <a class="btn btn-ghost" href="partners.html">Pitch an IP</a>
         </div>
         <div class="kicker">
@@ -51,25 +55,28 @@
           <div><strong>In development</strong> A slate of original studio projects</div>
         </div>
       </div>
-      <aside class="hero-aside" aria-hidden="true">
-        <span class="sparkle sparkle-a"></span>
-        <span class="sparkle sparkle-b"></span>
-        <span class="sparkle sparkle-c"></span>
-        <img class="hero-mascot" src="assets/royal-authority-helmet.png" alt="">
-      </aside>
     </div>
   </section>
+  <div class="wave-band" aria-hidden="true"></div>
 
   <section class="section">
     <div class="section-inner">
       <div class="section-head">
         <div>
+          <div class="torii" aria-hidden="true"><i class="kasagi"></i><i class="lintel"></i><div class="posts"><b></b><b></b></div></div>
+          <p class="jp-label">ゲーム</p>
           <div class="sec-num">01 — Featured slate</div>
           <h2>Games in development</h2>
         </div>
         <p class="section-intro">A first look at original studio projects. Titles and art here are placeholders for this example site and will be replaced as each game is announced.</p>
       </div>
-      <div class="game-grid">
+      <div class="games-wrap">
+        <figure class="mascot mascot-games">
+          <img class="mascot-art" src="assets/mascot-full.png" width="230" height="291" alt="The Royal Authority Games mascot waving and pointing to the games.">
+          <figcaption class="speech">Let's play!</figcaption>
+        </figure>
+        <div class="games-col">
+        <div class="game-grid">
         <a class="game-card" href="games.html#auric-vow">
           <div class="game-art"><span class="badge">In development</span><svg viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" preserveAspectRatio="xMidYMid slice">
   <defs>
@@ -121,14 +128,18 @@
             <span class="game-link">View project</span>
           </div>
         </a>
+        </div>
+        <p class="games-more"><a class="btn btn-ghost" href="games.html">See all projects</a></p>
       </div>
-      <p style="margin-top:28px"><a class="btn btn-ghost" href="games.html">See all projects</a></p>
+      </div>
     </div>
   </section>
 
+  <div class="noren" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
   <section class="partner-band" id="partners-cta">
     <div class="partner-inner">
       <div>
+        <p class="jp-label">パートナー</p>
         <div class="sec-num">02 — For rights holders</div>
         <h2>Own an IP? Let’s build the game it deserves.</h2>
         <p class="lede">We translate iconic characters, worlds, and moments into games with a licensor-ready process: from first pitch through playtest notes and manufacturing-friendly files.</p>
@@ -149,6 +160,7 @@
     <div class="section-inner">
       <div class="section-head">
         <div>
+          <p class="jp-label">お知らせ</p>
           <div class="sec-num">03 — News</div>
           <h2>Studio notes</h2>
         </div>
