@@ -255,7 +255,7 @@ textarea{min-height:140px;resize:vertical}
   .page-hero{padding:48px 20px 32px}
   .legal{flex-direction:column}
   .site-footer .email, .contact-card .email, a.email{overflow-wrap:break-word;word-break:normal}
-  .contact-card .email, .partner-band a.email{font-size:clamp(1rem,4.8vw,1.5rem);letter-spacing:0}
+  .contact-card .email, .partner-band a.email{font-size:1.15rem;letter-spacing:0}
   .btn{letter-spacing:.08em}
   .mascot-about{display:none}
   .sparkle{display:none}
