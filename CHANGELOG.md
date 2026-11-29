@@ -7,3 +7,11 @@
 - Ten partners use official logo files downloaded from Wikimedia Commons, recolored to navy `#10153D` on a washi `#F6F0E4` band. Toys is a navy text wordmark because no official logo could be identified.
 - Sources for each file are listed in `assets/partners/SOURCES.md`.
 - CSS cache version bumped to `20261129b`.
+
+## 2026-11-29 — Partner strip moved under the hero
+
+- Moved the thin partner strip from above the site header so it sits directly under the first hero/banner on each page.
+- Homepage: immediately below the tatami hero image, before the hero kickers.
+- About, Contact, Events, Games, News, Partners: immediately below each page-hero banner.
+- 404: no hero/banner, so the strip sits immediately below the site header.
+- Look, logos, loop, hover pause, fades, and reduced-motion are unchanged. CSS cache version is still `20261129b`.
