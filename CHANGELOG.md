@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-06 — Partner strip relabeled as past collaborators
+
+- Relabeled the scrolling studio-name strip on every public page as “Brands we've worked with” (visible eyebrow, aria-label, and visually hidden name list).
+- Kept all eleven names and logo files. Dropped the “in this draft” and missing-logo wording from the hidden text.
+- CSS cache version bumped to `20261206a`.
+
 ## 2026-11-29 — Partner strip
 
 - Added a thin scrolling partner strip at the top of every public page (Home, Games, Events, About, Partners, News, Contact, 404).
