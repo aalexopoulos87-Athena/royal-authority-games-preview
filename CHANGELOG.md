@@ -2,11 +2,11 @@
 
 ## 2026-12-23 — Homepage hero, brands heading, Events nav, About strip
 
-- Homepage hero: artwork sits on the left and fades into the washi ground on its right; headline and CTAs sit on the right. Narrower screens stack the illustration above the copy.
+- Homepage hero: the tatami illustration is flipped so the full scene stays visible on the left, with a right-edge fade into the washi ground; headline and CTAs sit on the right. Narrower screens stack the full illustration above the copy.
 - Brands strip heading now reads “Brands our team have worked with”.
-- Events is hidden from the header and footer navigation.
+- Events and News are hidden from the header and footer navigation. In-page links, buttons, and the homepage news preview that led to those pages are removed.
 - About page no longer shows the scrolling brand strip; the studio intro follows the page hero.
-- CSS cache version bumped to `20261223a`.
+- CSS cache version bumped to `20261223b`.
 
 ## 2026-12-06 — Partner strip relabeled as past collaborators
 
