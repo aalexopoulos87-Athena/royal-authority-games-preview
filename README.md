@@ -6,4 +6,4 @@ GitHub Pages is served from the `main` branch root. Pages include a `noindex,nof
 
 Contact: info@royalauthoritygames.com
 
-The homepage hero is a tatami play-session illustration (webp, with a JPEG fallback), shown uncropped on the left with the headline on the right from tablet width upward. On phones, the full illustration sits edge-to-edge above the copy. The scrolling brand strip appears on the homepage only. Additional mascot poses appear on Games (dice and TCG) and Partners (playtest table-flip), plus a playful 404 page.
+The homepage hero is a tatami play-session illustration (webp, with a JPEG fallback). Additional mascot poses appear on Games (dice and TCG) and Partners (playtest table-flip), plus a playful 404 page.
