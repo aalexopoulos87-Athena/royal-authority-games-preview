@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-23 — Responsive hero placement and homepage-only brand strip
+
+- Homepage hero keeps the full flipped tatami illustration on the left and the copy on the right at every width, including tablet and mobile portrait. Artwork stays uncropped; type, padding, and buttons scale fluidly so the copy stays readable without covering the characters.
+- Illustrated game cards use a 16:9 frame so the key art is shown in full. Other left-art / right-text blocks keep that placement on narrower screens.
+- The scrolling “Brands our team have worked with” strip remains on the homepage only and is removed from every other HTML page.
+- CSS cache version bumped to `20261223c`.
+
 ## 2026-12-23 — Homepage hero, brands heading, Events nav, About strip
 
 - Homepage hero: the tatami illustration is flipped so the full scene stays visible on the left, with a right-edge fade into the washi ground; headline and CTAs sit on the right. Narrower screens stack the full illustration above the copy.
