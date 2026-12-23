@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-23 — Homepage hero, brands heading, Events nav, About strip
+
+- Homepage hero: artwork sits on the left and fades into the washi ground on its right; headline and CTAs sit on the right. Narrower screens stack the illustration above the copy.
+- Brands strip heading now reads “Brands our team have worked with”.
+- Events is hidden from the header and footer navigation.
+- About page no longer shows the scrolling brand strip; the studio intro follows the page hero.
+- CSS cache version bumped to `20261223a`.
+
 ## 2026-12-06 — Partner strip relabeled as past collaborators
 
 - Relabeled the scrolling studio-name strip on every public page as “Brands we've worked with” (visible eyebrow, aria-label, and visually hidden name list).

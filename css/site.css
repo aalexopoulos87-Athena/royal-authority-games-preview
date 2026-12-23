@@ -215,6 +215,7 @@ textarea{min-height:140px;resize:vertical}
 .newsletter input{flex:1;min-width:0;background:#1a1e3c;border-color:rgba(228,175,95,.28);color:var(--cream)}
 
 .page-hero{padding:72px 24px 40px;position:relative;background:linear-gradient(180deg,#FFF8EE,var(--washi))}
+.about-page .page-hero{padding-bottom:56px}
 .page-hero-inner{max-width:var(--max);margin:0 auto;position:relative}
 .page-hero h1{font-size:clamp(2.8rem,6vw,5rem)}
 .about-hero{padding-bottom:72px}
@@ -277,15 +278,15 @@ textarea{min-height:140px;resize:vertical}
 .section-inner.about-lead{position:relative;padding-bottom:40px;min-height:280px}
 
 
-/* Tatami play-session hero */
-.hero-tatami{position:relative;height:clamp(520px, calc(100vw * 9 / 16), 800px);min-height:0;display:grid;align-items:center;overflow:hidden;background:#FEEED5;color:var(--navy)}
-.hero-tatami .hero-art{position:absolute;inset:0}
-.hero-tatami .hero-art picture,.hero-tatami .hero-art img{position:absolute;inset:0;width:100%;height:100%;display:block;object-fit:cover;object-position:right center}
-.hero-shade{position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(90deg, rgba(246,240,228,.78) 0%, rgba(246,240,228,.62) 20%, rgba(246,240,228,.28) 34%, rgba(246,240,228,0) 48%)}
-.hero-tatami .hero-inner{position:relative;z-index:2;max-width:var(--max);margin:0 auto;padding:56px 24px 64px;width:100%}
-.hero-tatami h1{font-size:clamp(2.55rem, 4.4vw, 4.15rem);margin-bottom:12px}
-.hero-tatami .hero-copy{max-width:21.5rem}
-.hero-tatami .lede{color:var(--muted);max-width:21.5rem;font-size:1.02rem;margin-bottom:22px}
+/* Tatami play-session hero — art on the left, copy on the right */
+.hero-tatami{position:relative;height:clamp(520px, calc(100vw * 9 / 16), 800px);min-height:0;display:grid;grid-template-columns:minmax(0,1.18fr) minmax(22rem,.82fr);align-items:stretch;overflow:hidden;background:#FEEED5;color:var(--navy)}
+.hero-tatami .hero-art{position:relative;grid-column:1;min-width:0;z-index:0;pointer-events:none;-webkit-mask-image:linear-gradient(90deg,#000 0%,#000 68%,rgba(0,0,0,.55) 84%,transparent 100%);mask-image:linear-gradient(90deg,#000 0%,#000 68%,rgba(0,0,0,.55) 84%,transparent 100%)}
+.hero-tatami .hero-art picture,.hero-tatami .hero-art img{position:absolute;inset:0;width:100%;height:100%;display:block;object-fit:cover;object-position:78% center}
+.hero-shade{position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(270deg, #FEEED5 0%, rgba(254,238,213,.55) 18%, rgba(254,238,213,0) 38%)}
+.hero-tatami .hero-inner{position:relative;z-index:2;grid-column:2;max-width:none;margin:0;padding:56px 40px 64px 12px;width:100%;display:flex;align-items:center;justify-content:flex-start}
+.hero-tatami h1{font-size:clamp(2.35rem, 3.6vw, 3.85rem);margin-bottom:12px}
+.hero-tatami .hero-copy{max-width:24rem}
+.hero-tatami .lede{color:var(--muted);max-width:24rem;font-size:1.02rem;margin-bottom:22px}
 
 .hero-kickers{background:var(--washi);padding:22px 24px 6px;position:relative;z-index:1}
 .hero-kickers-inner{max-width:var(--max);margin:0 auto;display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
@@ -342,16 +343,21 @@ textarea{min-height:140px;resize:vertical}
   .dice-copy p{margin-left:auto;margin-right:auto}
   .tcg-head{margin-bottom:16px}
 }
-@media (max-width: 800px){
+@media (max-width: 980px){
   .hero-tatami{display:flex;flex-direction:column;height:auto;min-height:0;background:linear-gradient(180deg,#FFF8EE,var(--washi));align-items:stretch}
-  .hero-tatami .hero-art{position:relative;order:2;height:min(68vw,380px);min-height:260px}
-  .hero-kickers-inner{grid-template-columns:1fr;gap:16px;text-align:left}
-  .hero-tatami h1{font-size:clamp(2.4rem,11vw,3.4rem)}
-  .hero-tatami .hero-art picture,.hero-tatami .hero-art img{object-position:78% 58%}
-  .hero-shade{background:linear-gradient(180deg, var(--washi) 0%, rgba(246,240,228,0) 28%);height:48px;top:auto;bottom:auto;order:2}
-  .hero-tatami .hero-inner{order:1;padding:36px 20px 12px}
-  .hero-tatami .hero-copy{max-width:none}
+  .hero-tatami .hero-art{position:relative;order:1;width:100%;height:min(62vw,420px);min-height:260px;-webkit-mask-image:linear-gradient(180deg,#000 0%,#000 78%,transparent 100%);mask-image:linear-gradient(180deg,#000 0%,#000 78%,transparent 100%)}
+  .hero-tatami h1{font-size:clamp(2.4rem,8vw,3.4rem)}
+  .hero-tatami .hero-art picture,.hero-tatami .hero-art img{object-position:72% 55%}
+  .hero-shade{display:none}
+  .hero-tatami .hero-inner{order:2;padding:12px 24px 36px;justify-content:flex-start}
+  .hero-tatami .hero-copy,.hero-tatami .lede{max-width:none}
   .hero-tatami .kicker{margin-top:20px}
+}
+@media (max-width: 800px){
+  .hero-kickers-inner{grid-template-columns:1fr;gap:16px;text-align:left}
+  .hero-tatami .hero-art{height:min(72vw,400px)}
+  .hero-tatami h1{font-size:clamp(2.4rem,11vw,3.4rem)}
+  .hero-tatami .hero-inner{padding:12px 20px 36px}
 }
 @media (prefers-reduced-motion: reduce){
   .mascot-dice img,.mascot-tcg img,.mascot-flip img{animation:none}
