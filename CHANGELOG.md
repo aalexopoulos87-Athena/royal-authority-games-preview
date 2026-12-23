@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-23: Launch
+
+- Hid Events and News (removed links and teasers; pages kept with noindex).
+- Opened public pages to search engines; added canonical, social preview tags and sitemap.
+- Removed preview and draft wording; the contact form now opens an email.
+- Added leadership to About; scaled the homepage mascot; fixed overlaps, tap targets and small text.
+
 ## 2026-12-06 — Partner strip relabeled as past collaborators
 
 - Relabeled the scrolling studio-name strip on every public page as “Brands we've worked with” (visible eyebrow, aria-label, and visually hidden name list).

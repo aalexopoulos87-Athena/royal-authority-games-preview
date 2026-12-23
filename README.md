@@ -1,8 +1,8 @@
-# Royal Authority Games — example preview
+# Royal Authority Games website
 
-An example static website for Royal Authority Games, using the official logo, the studio mascot, and a washi (light Japanese paper) palette: cream grounds, navy text, vermilion accents, and gold as decoration or as a button fill with navy type.
+A static website for Royal Authority Games, using the official logo, the studio mascot, and a washi (light Japanese paper) palette: cream grounds, navy text, vermilion accents, and gold as decoration or as a button fill with navy type.
 
-GitHub Pages is served from the `main` branch root. Pages include a `noindex,nofollow` meta tag.
+GitHub Pages is served from the `main` branch root. Public pages are indexable. The Events and News pages are hidden (no links to them, `noindex`). The 404 page uses `/royal-authority-games-preview/` paths; update them if a custom domain is added.
 
 Contact: info@royalauthoritygames.com
 

@@ -391,10 +391,10 @@ body.page-404{display:block;min-height:100vh;padding:0}
 @keyframes mascot-pose-dice{
   0%{transform:translateY(0) rotate(0)}
   12%{transform:translateY(10px) rotate(-8deg)}
-  32%{transform:translateY(-86px) rotate(26deg)}
-  48%{transform:translateY(-78px) rotate(-20deg)}
+  32%{transform:translateY(-13px) rotate(26deg)}
+  48%{transform:translateY(-12px) rotate(-20deg)}
   64%{transform:translateY(8px) rotate(6deg)}
-  76%{transform:translateY(-22px) rotate(-4deg)}
+  76%{transform:translateY(-3px) rotate(-4deg)}
   88%{transform:translateY(4px) rotate(2deg)}
   100%{transform:translateY(0) rotate(0)}
 }
@@ -667,3 +667,66 @@ body.page-404{display:block;min-height:100vh;padding:0}
   .partner-strip-viewport::before,
   .partner-strip-viewport::after{display:none}
 }
+
+
+/* Launch polish */
+.nav a.btn,.nav a.btn:hover,.nav a.btn[aria-current="page"]{color:var(--surface);padding:.7rem 1.15rem}
+.nav a.btn[aria-current="page"]::after{display:none}
+.team{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:24px}
+.team article{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:24px}
+.team h3{font-size:1.3rem;margin:0 0 6px}
+.team p{margin:0;color:var(--muted)}
+@media (max-width:760px){.team{grid-template-columns:1fr}}
+
+/* Section 1 mascot: a small companion, always smaller than the heading and copy beside it */
+@media (min-width:821px){
+  .featured-head{grid-template-columns:minmax(16rem,34rem) minmax(0,300px);justify-content:start;align-items:end;column-gap:32px}
+  .mascot-chase{height:112px;align-self:end}
+}
+@media (max-width:820px){
+  .mascot-chase{order:0;height:72px;width:min(100%,220px);margin:4px 0 0;align-self:flex-start}
+}
+
+/* Speech bubbles sit above the mascot in the layout instead of on top of it */
+.mascot .speech,.mascot-dice .speech,.mascot-tcg .speech,.mascot-flip .speech{position:relative;inset:auto;transform:none;order:-1;align-self:center;margin:0 0 16px}
+.mascot-tcg,.mascot-flip,body.partners-page .mascot-flip,body.page-404 .mascot-flip{display:flex;flex-direction:column;align-items:center}
+.speech:after{left:50%;margin-left:-8px}
+@media (max-width:980px){
+  .mascot-about{position:static;width:140px;margin:28px auto 0}
+  .section-inner.about-lead{min-height:0}
+}
+@media (max-width:640px){.mascot-about{display:none}}
+
+/* Touch targets */
+.nav a:not(.btn){display:inline-flex;align-items:center;min-height:44px;min-width:40px}
+.nav a[aria-current="page"]:not(.btn)::after{bottom:6px}
+.nav a.btn{min-height:44px}
+.menu-toggle{width:44px;height:44px}
+.btn{min-height:44px;max-width:100%;text-align:center}
+.site-footer li{margin:0}
+.site-footer li a{display:inline-flex;align-items:center;min-height:40px;min-width:40px}
+.faq details{padding:0}
+.faq summary{padding:18px 0;min-height:44px}
+.faq p{margin:0 0 18px}
+@media (max-width:980px){.nav{gap:4px;max-height:calc(100vh - var(--header));overflow-y:auto}}
+
+/* Readable small labels, and nothing wider than a 320px screen */
+.partner-strip-label,.partner-wordmark,.game-art .badge,.game-meta,.game-link,.sec-num{font-size:.72rem}
+.contact-grid>*,form,form label,form input,form select,form textarea{min-width:0;max-width:100%}
+.cta-row .btn{white-space:normal}
+
+.section h2+p{margin-top:14px}
+@media (max-width:359px){.page-hero h1{font-size:2.35rem}}
+
+.site-footer a.btn-gold,.site-footer a.btn-gold:hover{color:var(--navy)}
+/* Keep the dice-chasing mascot visible between runs */
+.mascot-chase:not(.is-animating) .mascot-chase-stage{visibility:hidden}
+.mascot-chase:not(.is-animating) .chase-static{display:flex}
+@media (max-width:820px){.mascot-chase .chase-static{justify-content:flex-start}.mascot-chase .chase-static img{object-position:left bottom}}
+
+/* Keep the studio email on whole words, and the mobile menu fully opaque */
+.contact-grid a.email,.contact-card a.email{font-size:clamp(.95rem,4.8vw,1.3rem)}
+@media (max-width:980px){.nav{background:#FFF8EE}}
+
+/* Mascot animations never widen the page */
+main{overflow-x:clip}

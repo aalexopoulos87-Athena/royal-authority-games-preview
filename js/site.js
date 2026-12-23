@@ -7,16 +7,20 @@
       toggle.setAttribute("aria-expanded", open ? "true" : "false");
     });
   }
-  document.querySelectorAll("form[data-preview]").forEach((form) => {
+  document.querySelectorAll("form[data-mailto]").forEach((form) => {
     form.addEventListener("submit", (e) => {
       e.preventDefault();
+      const data = new FormData(form);
+      const get = (k) => String(data.get(k) || "").trim();
+      const subject = "Website enquiry from " + get("name");
+      const body = get("message") + "\n\nName: " + get("name") + "\nEmail: " + get("email") + "\nI am " + get("role");
       const status = form.querySelector(".form-status");
       if (status){
         status.hidden = false;
         status.dataset.ok = "1";
-        status.textContent = "Thanks — this example site does not send messages yet. Email info@royalauthoritygames.com and we will get back to you.";
+        status.textContent = "Your email app should open with the message ready. Press send there. If nothing opens, write to info@royalauthoritygames.com.";
       }
-      form.reset();
+      window.location.href = "mailto:info@royalauthoritygames.com?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
     });
   });
   const roll = document.querySelector("[data-roll-game]");
