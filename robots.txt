@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://aalexopoulos87-athena.github.io/royal-authority-games-preview/sitemap.xml
+Sitemap: https://royalauthoritygames.com/sitemap.xml
