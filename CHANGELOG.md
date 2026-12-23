@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-23 — Mobile hero stacks art above copy; homepage pillars removed
+
+- On phones narrower than 768px, the homepage hero shows the full flipped tatami illustration edge-to-edge, with the headline, body copy, and buttons stacked cleanly underneath on the cream ground.
+- Tablet and desktop keep the existing side-by-side hero: uncropped flipped artwork on the left and writing on the right.
+- The three homepage pillars under the brand strip (Licensor-ready, Fan-first design, In development) are removed so the scrolling brand banner leads cleanly into the featured slate.
+- CSS cache version bumped to `20261223d`.
+
 ## 2026-12-23 — Responsive hero placement and homepage-only brand strip
 
 - Homepage hero keeps the full flipped tatami illustration on the left and the copy on the right at every width, including tablet and mobile portrait. Artwork stays uncropped; type, padding, and buttons scale fluidly so the copy stays readable without covering the characters.
